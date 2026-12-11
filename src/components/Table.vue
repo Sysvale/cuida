@@ -171,7 +171,9 @@ export default {
 		/**
 		 * Array contendo os campos a serem exibidos no cabeçalho da tabela. Os campos devem estar no seguinte formato:
 		 *
-		 * ``{ key: 'exampleKey1', label: 'exampleLabel1' }``
+		 * ``{ key: 'exampleKey1', label: 'exampleLabel1', width: '50%', formatter: (value) => value }``
+		 *
+		 * Onde `key` é a chave do valor a ser exibido (aceitando notação de ponto para valores aninhados, como `'endereco.cidade'`), `label` é o texto do cabeçalho, `width` é a largura da coluna e `formatter` é uma função que recebe o valor da célula e retorna o valor formatado. Apenas `key` é obrigatória.
 		 *
 		 * Ou em formato de string simples (``'fieldkey'``). Neste caso, o valor exibido no cabeçalho da tabela será a string convertida para [Start Case](https://en.wikipedia.org/wiki/Letter_case#Stylistic_or_specialised_usage).
 		 *
