@@ -42,6 +42,40 @@ Tables são componentes utilizados para exibir e organizar conteúdo, facilitand
 
 ---
 
+## Configuração dos campos
+
+Além do formato em string simples, cada item da prop `fields` pode ser um objeto com as seguintes propriedades:
+
+| Nome | Tipo | Obrigatório | Descrição |
+|------|------|-------------|-----------|
+| `key` | `String` | Sim | Chave do valor a ser exibido na coluna, correspondente a uma das chaves dos objetos enviados em `items`. Aceita notação de ponto para acessar valores aninhados (ex.: `'endereco.cidade'`) |
+| `label` | `String` | Não | Texto exibido no cabeçalho da coluna |
+| `width` | `String` | Não | Largura da coluna (ex.: `'50%'`). Quando não informada, a largura é definida automaticamente |
+| `formatter` | `Function` | Não | Função que recebe o valor da célula e retorna o valor formatado a ser exibido |
+
+```js
+const fields = [
+	{
+		key: 'nome',
+		label: 'Nome',
+		width: '50%',
+	},
+	{
+		key: 'endereco.cidade',
+		label: 'Cidade',
+	},
+	{
+		key: 'salario',
+		label: 'Salário',
+		formatter: (value) => value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }),
+	},
+];
+```
+
+⚠️ O `formatter` é aplicado apenas no conteúdo padrão da célula. Caso o slot `table-item` seja utilizado, a formatação fica a cargo do conteúdo do slot. A ordenação também considera sempre o valor original, sem formatação.
+
+---
+
 ## Props
 
 <APITable
