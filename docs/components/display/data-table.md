@@ -20,6 +20,7 @@ O DataTable é um wrapper da tabela base, que adiciona funcionalidades de usabil
 
 ## Obs.:
 - O **DataTable** utiliza internamente o componente **_table_**. Isso significa que todas as _props_ aceitas pela tabela original e todos os eventos emitidos por ela também são aceitos e emitidos pelo **DataTable**, garantindo total compatibilidade com a **API** da tabela base.
+- A prop `fields` segue o mesmo formato da tabela base, aceitando também as propriedades `width` e `formatter` em cada campo. Veja a seção [Configuração dos campos](/components/display/table#configuracao-dos-campos) da documentação do **Table**.
 
 
 ---
