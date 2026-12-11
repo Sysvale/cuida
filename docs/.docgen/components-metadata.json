@@ -759,7 +759,7 @@
     "props": [
       {
         "name": "data",
-        "description": "Define o conjunto de dados a serem mostrados no gráfico.\nO objeto deve conter o parâmetro `name` (para identificar o conjunto de dados)\ne `datasets`, array de objetos que apresentará `label` (indicar o rótulo do dado),\n`data` (array com os valores númericos) e, opcionalmente, `variant` (variante de cor do cuida específica para o dataset).",
+        "description": "Define o conjunto de dados a serem mostrados no gráfico.\nO objeto deve conter o parâmetro `name` (para identificar o conjunto de dados)\ne `datasets`, array de objetos que apresentará `label` (indicar o rótulo do dado) e\n`data` (array com os valores númericos).",
         "type": {
           "name": "array"
         },
